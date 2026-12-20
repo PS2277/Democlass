@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Get Internship From Us | Disha Computer Institute</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <span class="logo-iso">An ISO 9001:2015 Certified</span>
+        <span class="logo-main">DISHA</span>
+        <span class="logo-sub">COMPUTER INSTITUTE</span>
+        <span class="logo-tagline">Experts In Computer Training</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="internship.html" class="active">Get Internship From Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+
+      <div class="social-group">
+        <span class="follow-text">FOLLOW US:</span>
+        <a href="https://facebook.com" target="_blank" class="social-btn" aria-label="Facebook">f</a>
+        <a href="https://instagram.com" target="_blank" class="social-btn" aria-label="Instagram">in</a>
+        <a href="https://youtube.com" target="_blank" class="social-btn" aria-label="YouTube">▶</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <h1>Get Internship From Us</h1>
+      <p>Gain real-world project experience, industry mentorship, and a verified internship certificate to launch your career.</p>
+    </div>
+  </section>
+
+  <!-- Main Internship Info & Application Form -->
+  <section class="section">
+    <div class="container two-col-layout">
+      <!-- Left Column: Program Highlights -->
+      <div>
+        <span class="section-tag">HANDS-ON INDUSTRY EXPERIENCE</span>
+        <h2 style="font-size: 1.9rem; color: var(--dark); margin-bottom: 1rem;">Bridge the Gap Between Classroom &amp; Career</h2>
+        <p style="color: var(--muted); margin-bottom: 1.5rem;">
+          Our structured internship programs give students and fresh graduates the opportunity to work on live software, accounting, and digital media projects under the guidance of experienced mentors.
+        </p>
+
+        <div style="display: flex; flex-direction: column; gap: 1.15rem;">
+          <div class="form-panel" style="padding: 1.25rem;">
+            <h3 style="font-size: 1.08rem; color: var(--dark); margin-bottom: 0.25rem;">💻 Live Industry Projects</h3>
+            <p style="font-size: 0.92rem; color: var(--muted);">Work on real client assignments, web applications, GST filings, and data dashboards.</p>
+          </div>
+
+          <div class="form-panel" style="padding: 1.25rem;">
+            <h3 style="font-size: 1.08rem; color: var(--dark); margin-bottom: 0.25rem;">📜 Experience Letter &amp; Certification</h3>
+            <p style="font-size: 0.92rem; color: var(--muted);">Receive an official Internship Completion Certificate and project portfolio for job interviews.</p>
+          </div>
+
+          <div class="form-panel" style="padding: 1.25rem;">
+            <h3 style="font-size: 1.08rem; color: var(--dark); margin-bottom: 0.25rem;">🕒 Flexible Duration &amp; Modes</h3>
+            <p style="font-size: 0.92rem; color: var(--muted);">Choose 1-month, 3-month, or 6-month internships available in offline branch or hybrid mode.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Internship Application Form -->
+      <div class="form-panel">
+        <span class="section-tag">APPLY TODAY</span>
+        <h3 style="font-size: 1.4rem; color: var(--dark); margin-bottom: 0.35rem;">Internship Application Form</h3>
+        <p style="font-size: 0.9rem; color: var(--muted); margin-bottom: 1.35rem;">Submit your details and our internship coordinator will schedule your screening.</p>
+
+        <form id="internshipForm">
+          <div class="form-group">
+            <label for="internName">Full Name</label>
+            <input type="text" id="internName" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="internPhone">Mobile / WhatsApp Number</label>
+            <input type="tel" id="internPhone" placeholder="Enter 10-digit mobile number" required />
+          </div>
+
+          <div class="form-group">
+            <label for="internEmail">Email Address</label>
+            <input type="email" id="internEmail" placeholder="you@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="internDomain">Preferred Internship Domain</label>
+            <select id="internDomain" required>
+              <option value="">-- Select Internship Track --</option>
+              <option>Web Development (Frontend / Full-Stack)</option>
+              <option>Python &amp; Data Analytics</option>
+              <option>Tally Prime, GST &amp; Corporate Accounting</option>
+              <option>Graphic Design &amp; Video Editing</option>
+              <option>Digital Marketing &amp; SEO</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="internDuration">Preferred Duration</label>
+            <select id="internDuration" required>
+              <option>1 Month (Short-Term Project)</option>
+              <option>3 Months (Industrial Training)</option>
+              <option>6 Months (Comprehensive Internship)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="internCity">Preferred Branch City</label>
+            <input type="text" id="internCity" placeholder="e.g. Mumbai, Pune, Nashik" required />
+          </div>
+
+          <button type="submit" class="btn btn-red" style="width: 100%;">Submit Internship Application</button>
+          <div class="success-banner">Application submitted! Our internship coordinator will contact you shortly.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Available Internship Tracks -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="center-head">
+        <span class="section-tag">OPEN TRACKS</span>
+        <h2>Popular Internship Domains</h2>
+        <p>Select a track aligned with your academic background or career goals.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-body">
+            <div>
+              <div class="card-meta-row">
+                <span style="color: var(--red);">Software &amp; Web</span>
+                <span>3 – 6 Months</span>
+              </div>
+              <h3>Web &amp; Software Development Intern</h3>
+              <p>Build responsive websites, REST APIs, and database-backed apps using HTML, CSS, JavaScript, Python, or Java.</p>
+            </div>
+            <div class="card-footer">
+              <span>Live Code Reviews</span>
+              <button class="btn btn-red open-enquiry-btn" data-title="Web & Software Development Internship" style="padding: 0.4rem 0.9rem; font-size: 0.85rem;">Apply</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-body">
+            <div>
+              <div class="card-meta-row">
+                <span style="color: var(--red);">Finance &amp; Tax</span>
+                <span>1 – 3 Months</span>
+              </div>
+              <h3>Accounting &amp; GST Compliance Intern</h3>
+              <p>Assist with voucher entries, bank reconciliation, GST return preparation, and Excel MIS reports in Tally Prime.</p>
+            </div>
+            <div class="card-footer">
+              <span>Practical Case Studies</span>
+              <button class="btn btn-red open-enquiry-btn" data-title="Accounting & GST Compliance Internship" style="padding: 0.4rem 0.9rem; font-size: 0.85rem;">Apply</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-body">
+            <div>
+              <div class="card-meta-row">
+                <span style="color: var(--red);">Creative &amp; Growth</span>
+                <span>1 – 3 Months</span>
+              </div>
+              <h3>Digital Marketing &amp; Design Intern</h3>
+              <p>Create social media campaigns, SEO audits, brand graphics, and promotional reels for real business campaigns.</p>
+            </div>
+            <div class="card-footer">
+              <span>Portfolio Building</span>
+              <button class="btn btn-red open-enquiry-btn" data-title="Digital Marketing & Design Internship" style="padding: 0.4rem 0.9rem; font-size: 0.85rem;">Apply</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4 style="color:#fff; font-size:1.3rem;">DISHA COMPUTERS</h4>
+        <p style="font-size:0.9rem;">We're always in search for talented and motivated people. Don't be shy, introduce yourself!</p>
+      </div>
+      <div>
+        <h4>Useful Links</h4>
+        <ul>
+          <li><a href="contact.html#franchise">Franchise Enquiry</a></li>
+          <li><a href="courses.html">All Certification Courses</a></li>
+          <li><a href="internship.html">Internship Programs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Our Company</h4>
+        <ul>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="internship.html">Get Internship From Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get Contact</h4>
+        <p style="font-size:0.9rem; margin-bottom:0.8rem;"><strong>Email:</strong> dishacomputerinstitute.in@gmail.com</p>
+        <a href="contact.html" class="btn btn-red">Contact With Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright © 2026 Disha Group All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <!-- Shared Modal & Scroll Top -->
+  <div class="modal-backdrop" id="globalModal">
+    <div class="modal-card">
+      <button class="modal-close" id="closeGlobalModal">&times;</button>
+      <h3 id="modalTitle" style="margin-bottom:0.35rem;">Apply for Internship</h3>
+      <p id="modalDesc" style="font-size:0.9rem; color:var(--muted); margin-bottom:1.1rem;">Enter your details and our internship coordinator will contact you.</p>
+      <form id="modalForm">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" placeholder="Enter your full name" required />
+        </div>
+        <div class="form-group">
+          <label>Mobile Number</label>
+          <input type="tel" placeholder="Enter 10-digit mobile number" required />
+        </div>
+        <div class="form-group">
+          <label>Preferred City</label>
+          <input type="text" placeholder="e.g. Mumbai, Pune, Nashik" required />
+        </div>
+        <button type="submit" class="btn btn-red" style="width:100%;">Submit Application</button>
+        <div class="success-banner" id="modalSuccess">Thank you! Our team will reach out shortly.</div>
+      </form>
+    </div>
+  </div>
+
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">&#8593;</button>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us &amp; Franchise Enquiry | Disha Computer Institute</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <span class="logo-iso">An ISO 9001:2015 Certified</span>
+        <span class="logo-main">DISHA</span>
+        <span class="logo-sub">COMPUTER INSTITUTE</span>
+        <span class="logo-tagline">Experts In Computer Training</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="internship.html">Get Internship From Us</a></li>
+        <li><a href="contact.html" class="active">Contact Us</a></li>
+      </ul>
+
+      <div class="social-group">
+        <span class="follow-text">FOLLOW US:</span>
+        <a href="https://facebook.com" target="_blank" class="social-btn" aria-label="Facebook">f</a>
+        <a href="https://instagram.com" target="_blank" class="social-btn" aria-label="Instagram">in</a>
+        <a href="https://youtube.com" target="_blank" class="social-btn" aria-label="YouTube">▶</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <h1>Contact Us &amp; Branch Locator</h1>
+      <p>Have questions about course fees, batch timings, or starting a franchise? Reach out to our team.</p>
+    </div>
+  </section>
+
+  <!-- Main Contact & Branch Finder -->
+  <section class="section">
+    <div class="container two-col-layout">
+      <!-- Left Column: Branch Locator & Contact Info -->
+      <div>
+        <span class="section-tag">200+ CENTERS ACROSS INDIA</span>
+        <h2 style="font-size: 1.85rem; color: var(--dark); margin-bottom: 0.75rem;">Find Your Nearest Branch</h2>
+        <p style="color: var(--muted); margin-bottom: 1.5rem;">
+          Select a city below to view branch locations, counseling hours, and direct helpline numbers.
+        </p>
+
+        <!-- City Selector -->
+        <div class="form-panel" style="margin-bottom: 1.5rem;">
+          <div class="form-group">
+            <label for="citySelect">Select City</label>
+            <select id="citySelect">
+              <option value="mumbai">Mumbai &amp; Thane</option>
+              <option value="pune">Pune &amp; Pimpri-Chinchwad</option>
+              <option value="nashik">Nashik</option>
+              <option value="nagpur">Nagpur</option>
+              <option value="kolhapur">Kolhapur &amp; Sangli</option>
+            </select>
+          </div>
+
+          <div id="branchList" style="display: flex; flex-direction: column; gap: 0.85rem; margin-top: 1rem;"></div>
+        </div>
+
+        <!-- Direct Contact Cards -->
+        <div class="form-panel" style="padding: 1.35rem;">
+          <h3 style="font-size: 1.1rem; color: var(--dark); margin-bottom: 0.5rem;">Head Office &amp; Support</h3>
+          <p style="font-size: 0.92rem; color: var(--muted); margin-bottom: 0.35rem;">
+            <strong>Email:</strong> dishacomputerinstitute.in@gmail.com
+          </p>
+          <p style="font-size: 0.92rem; color: var(--muted); margin-bottom: 0.35rem;">
+            <strong>Counseling Hours:</strong> Monday – Saturday, 8:30 AM – 8:00 PM
+          </p>
+          <p style="font-size: 0.92rem; color: var(--muted);">
+            <strong>Franchise Desk:</strong> Open for new center partnerships across Maharashtra &amp; India.
+          </p>
+        </div>
+      </div>
+
+      <!-- Right Column: General & Franchise Inquiry Form -->
+      <div class="form-panel" id="franchise">
+        <span class="section-tag">SEND A MESSAGE</span>
+        <h3 style="font-size: 1.45rem; color: var(--dark); margin-bottom: 0.35rem;">Admission &amp; Franchise Enquiry</h3>
+        <p style="font-size: 0.9rem; color: var(--muted); margin-bottom: 1.35rem;">Fill out the form below and our team will respond within 24 hours.</p>
+
+        <form id="contactPageForm">
+          <div class="form-group">
+            <label for="contactName">Full Name</label>
+            <input type="text" id="contactName" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="contactPhone">Mobile / WhatsApp Number</label>
+            <input type="tel" id="contactPhone" placeholder="Enter 10-digit mobile number" required />
+          </div>
+
+          <div class="form-group">
+            <label for="contactEmail">Email Address</label>
+            <input type="email" id="contactEmail" placeholder="you@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="inquiryType">Enquiry Type</label>
+            <select id="inquiryType" required>
+              <option value="Course Admission">Course Admission &amp; Fee Details</option>
+              <option value="Internship">Internship Program Enquiry</option>
+              <option value="Franchise">Start a Disha Franchise Center</option>
+              <option value="Corporate Training">Corporate / College Workshop</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="contactCity">City / Area</label>
+            <input type="text" id="contactCity" placeholder="e.g. Andheri, Kothrud, Nashik Road" required />
+          </div>
+
+          <div class="form-group">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" rows="3" placeholder="Write your question or preferred batch timing..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-red" style="width: 100%;">Send Enquiry</button>
+          <div class="success-banner">Thank you! Your message has been received. Our team will get in touch shortly.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4 style="color:#fff; font-size:1.3rem;">DISHA COMPUTERS</h4>
+        <p style="font-size:0.9rem;">We're always in search for talented and motivated people. Don't be shy, introduce yourself!</p>
+      </div>
+      <div>
+        <h4>Useful Links</h4>
+        <ul>
+          <li><a href="contact.html#franchise">Franchise Enquiry</a></li>
+          <li><a href="courses.html">All Certification Courses</a></li>
+          <li><a href="internship.html">Internship Programs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Our Company</h4>
+        <ul>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="internship.html">Get Internship From Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get Contact</h4>
+        <p style="font-size:0.9rem; margin-bottom:0.8rem;"><strong>Email:</strong> dishacomputerinstitute.in@gmail.com</p>
+        <a href="contact.html" class="btn btn-red">Contact With Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright © 2026 Disha Group All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">&#8593;</button>
+  <script src="js/script.js"></script>
+  <script>
+    const cityBranches = {
+      mumbai: [
+        { name: "Dadar (West) Center", address: "2nd Floor, Station Plaza, Near Dadar West Railway Station, Mumbai", phone: "+91 98200 11223" },
+        { name: "Andheri (West) Center", address: "304 Business Point, S.V. Road, Andheri West, Mumbai", phone: "+91 98200 44556" },
+        { name: "Thane (West) Center", address: "1st Floor, Gokhale Road, Naupada, Thane West", phone: "+91 98200 77889" }
+      ],
+      pune: [
+        { name: "Kothrud Branch", address: "Paud Road, Near MIT College Corner, Kothrud, Pune", phone: "+91 98220 11223" },
+        { name: "Hadapsar Branch", address: "Solapur Highway, Opposite Gadital Bus Stand, Hadapsar, Pune", phone: "+91 98220 44556" },
+        { name: "Pimpri-Chinchwad Branch", address: "Old Mumbai-Pune Highway, Akurdi Chowk, PCMC", phone: "+91 98220 77889" }
+      ],
+      nashik: [
+        { name: "College Road Center", address: "2nd Floor, Harmony Arcade, College Road, Nashik", phone: "+91 98230 11223" },
+        { name: "Nashik Road Center", address: "Near Bitco Point, Jail Road Crossing, Nashik Road", phone: "+91 98230 44556" }
+      ],
+      nagpur: [
+        { name: "Dharampeth Center", address: "West High Court Road, Near Shankar Nagar Square, Nagpur", phone: "+91 98240 11223" },
+        { name: "Sitabuldi Center", address: "Variety Square, Main Market Road, Sitabuldi, Nagpur", phone: "+91 98240 44556" }
+      ],
+      kolhapur: [
+        { name: "Rajarampuri Center", address: "3rd Lane, Main Road, Rajarampuri, Kolhapur", phone: "+91 98250 11223" },
+        { name: "Sangli Center", address: "College Corner, Vishrambag Main Road, Sangli", phone: "+91 98250 44556" }
+      ]
+    };
+
+    const citySelect = document.getElementById("citySelect");
+    const branchList = document.getElementById("branchList");
+
+    function renderBranches(cityKey) {
+      const branches = cityBranches[cityKey] || [];
+      branchList.innerHTML = branches.map(b => `
+        <div style="padding: 0.9rem; border: 1px solid var(--border); border-radius: 8px; background: var(--bg);">
+          <strong style="color: var(--dark); display: block; margin-bottom: 0.2rem;">${b.name}</strong>
+          <span style="font-size: 0.88rem; color: var(--muted); display: block; margin-bottom: 0.25rem;">${b.address}</span>
+          <span style="font-size: 0.85rem; color: var(--red); font-weight: 600;">Phone: ${b.phone}</span>
+        </div>
+      `).join("");
+    }
+
+    citySelect.addEventListener("change", (e) => renderBranches(e.target.value));
+    renderBranches("mumbai");
+  </script>
+</body>
+</html>
